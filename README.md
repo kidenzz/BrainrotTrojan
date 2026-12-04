@@ -58,7 +58,7 @@ mvn clean package
 
 The generated JAR file will be available inside the `target/` directory.
 
-**Important:** You need to download the resources and put it to `resources/` directory before building. Otherwise, the virus will not work correctly.
+**Important:** You need to download the resources and put it to `src/main/resources/` directory before building. Otherwise, the virus will not work correctly.
 
 ## Tips
 
